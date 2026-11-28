@@ -21,8 +21,8 @@
       </h1>
 
       <p class="mx-auto mt-6 max-w-xl text-sm text-white/80 md:text-lg">
-        Experience comfort and elegance with our beautiful furniture
-        collection.
+        Turn your room with panto into a lot more minimalist
+        and modern with ease and speed.
       </p>
 
       <!-- Search -->
@@ -37,6 +37,7 @@
 
         <button
           class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-amber-500 text-white transition hover:bg-amber-600"
+          aria-label="Search furniture"
         >
           🔍
         </button>

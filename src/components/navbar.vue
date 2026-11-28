@@ -1,8 +1,11 @@
 
 <script setup>
-import { ref } from 'vue'
-
-const cartCount = ref(0)
+defineProps({
+  cartCount: {
+    type: Number,
+    default: 0,
+  },
+})
 </script>
 
 <template>
