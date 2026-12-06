@@ -131,6 +131,7 @@ function addToCart() {
               stroke="currentColor"
               class="h-5 w-5 text-white"
             >
+            
               <path
                 stroke-linecap="round"
                 stroke-linejoin="round"
@@ -313,3 +314,35 @@ function addToCart() {
 
   </main>
 </template>
+Waan helay code-kaaga. Aad baad u fiican tahay! Waxaan arkay in qaybta kuraastu hore u shaqaynayso, laakiin hal arrin ayaa dhiman.
+
+Hadda marka qofku riixo +, tirada Cart-ka oo keliya ayaa kordhaysa. Kursiga la doortay lama kaydinayo.
+
+Waxaan rabnaa inaan taas saxno.
+
+TALLAABADA 1: Saxidda Script-ka
+Marka hore, qaybta <script setup> ka beddel code-ka Cart-ka.
+
+Hadda waxaad haysataa:
+
+const cart = ref(0)
+
+function addToCart() {
+  cart.value++
+}
+
+Ku beddel sidan:
+
+const cartItems = ref([])
+
+const cart = computed(() => cartItems.value.length)
+
+const totalPrice = computed(() => {
+  return cartItems.value.reduce((total, product) => {
+    return total + product.price
+  }, 0)
+})
+
+function addToCart(product) {
+  cartItems.value.push(product)
+}
